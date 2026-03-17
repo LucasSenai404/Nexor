@@ -1,0 +1,80 @@
+.nexor-header{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    background-color: #1c2426;
+    border-bottom: 1px solid #324443;
+}
+
+.user-info h3{
+    font-size: 1.3rem;
+}
+
+.user-info p{
+    font-size: 0.8rem;
+    color: #000000;
+}
+
+.destaque{
+    color: #8a00c4;
+}
+
+.badge{
+    background-color: rgba(116, 116, 116, 0.292);
+    color: rgb(255, 204, 0);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgb(255, 200, 0);
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+}
+
+.notificacoes{
+    background: transparent;
+    border: none;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s;
+}
+
+.notidicacoes:hover{
+    color: #8a00c4;
+}
+
+.header-actions{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.badge{
+    background-color: rgba(116, 116, 116, 0.292);
+    color: rgb(255, 204, 0);
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid rgb(255, 200, 0);
+    font-size: 11px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+/* quando ativar */
+.pro-active{
+    background: linear-gradient(45deg,#ffd700,#ff8c00);
+    color: black;
+    box-shadow: 0 0 10px gold,
+                0 0 20px gold,
+                0 0 40px orange;
+}

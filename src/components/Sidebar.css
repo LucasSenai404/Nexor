@@ -1,0 +1,37 @@
+.nexor-sidebar{
+    width: 250px;
+    height: 100vh;
+    background-color: #1c2426;
+    border-right: 1px solid #28292c;
+    padding: 20px;
+}
+
+.logo{
+    color: #8a00c4;
+    margin-bottom: 40px;
+    font-size: 1.5rem;
+}
+
+.nav-item{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    color: #bebfc1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.nav-item:hover{
+    background-color: #58595f;
+    color: #bebfc1;
+}
+
+.fav-count{
+    background: #7c3aed;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    margin-left: 8px;
+}
